@@ -82,7 +82,7 @@
       ],
       address: {
         "@type": "PostalAddress",
-        streetAddress: ok(u.endereco),
+        streetAddress: ok(u.enderecoRua || u.endereco),
         addressLocality: u.cidade,
         addressRegion: u.uf,
         postalCode: ok(u.cep),

@@ -20,7 +20,9 @@ window.ORTO = {
       cidade: "Santos",
       uf: "SP",
       regiao: "Baixada Santista",
-      endereco: "Al. Armênio Mendes, 66 - Sl 1801, Aparecida",
+      endereco: "Al. Armênio Mendes, 66 - Sl 1801, Aparecida, Santos/SP",
+      // Só a rua, para o streetAddress do Schema.org (sem repetir cidade/UF).
+      enderecoRua: "Al. Armênio Mendes, 66 - Sl 1801, Aparecida",
       bairro: "Aparecida",
       cep: "11030-000",
       telefone: null,
