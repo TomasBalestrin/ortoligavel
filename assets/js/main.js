@@ -19,6 +19,10 @@
   }
 
   function linkZap(uni) {
+    // Link de rastreamento da clínica: contabiliza o clique e redireciona
+    // para o WhatsApp. Tem precedência sobre o wa.me montado aqui, que
+    // segue como reserva caso o encurtador saia do ar.
+    if (!faltando(C.linkWhatsapp)) return C.linkWhatsapp;
     var num = uni && uni.whatsapp;
     var msg = encodeURIComponent(C.msgWhatsapp || "Olá! Gostaria de agendar uma avaliação.");
     if (faltando(num)) return "#unidades";

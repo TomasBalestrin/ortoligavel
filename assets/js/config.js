@@ -49,6 +49,13 @@ window.ORTO = {
     // }
   ],
 
-  // Mensagem que já vem escrita quando o paciente abre o WhatsApp
+  // Link único de contato do WhatsApp (bethel.bio): registra o clique e
+  // encaminha ao WhatsApp da clínica, já com a mensagem pronta. Usado por
+  // todos os botões do site. Deixe vazio para voltar ao wa.me direto,
+  // montado a partir do whatsapp de cada unidade.
+  linkWhatsapp: "https://bethel.bio/ortoligavel",
+
+  // Mensagem de reserva, usada só quando linkWhatsapp está vazio
+  // (no link acima, o texto já vem definido pelo próprio bethel.bio).
   msgWhatsapp: "Olá! Vim pelo site e gostaria de agendar uma avaliação."
 };
